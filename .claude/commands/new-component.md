@@ -29,7 +29,7 @@ Given the component name `$ARGUMENTS`, produce a structured task brief in the fo
 - Any other component directory
 - `theme.css` (unless adding new CSS variables required by this component — flag before doing so)
 - CI workflows (`.github/`)
-- `CLAUDE.md`
+- `AGENTS.md`
 
 **Spec reference:** If `apps/docs/content/components/$ARGUMENTS_lowercase.mdx` exists, it is the spec — quote its props, variants, and behavior. Otherwise, ask the human for a short brief before writing any code:
 - Base UI primitive (or "custom")

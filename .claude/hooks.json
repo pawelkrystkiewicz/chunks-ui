@@ -15,7 +15,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '=== CLAUDE.md (re-injected before compaction) ===' && cat CLAUDE.md"
+            "command": "echo '=== AGENTS.md (re-injected before compaction) ===' && cat AGENTS.md"
           }
         ]
       }
@@ -60,20 +60,20 @@
         ]
       },
       {
-        "matcher": "Write(CLAUDE.md)",
+        "matcher": "Write(AGENTS.md)",
         "hooks": [
           {
             "type": "block",
-            "message": "CLAUDE.md is a human-authored spec. Agents must not overwrite it."
+            "message": "AGENTS.md is a human-authored spec. Agents must not overwrite it."
           }
         ]
       },
       {
-        "matcher": "Edit(CLAUDE.md)",
+        "matcher": "Edit(AGENTS.md)",
         "hooks": [
           {
             "type": "block",
-            "message": "CLAUDE.md is a human-authored spec. Agents must not modify it."
+            "message": "AGENTS.md is a human-authored spec. Agents must not modify it."
           }
         ]
       },
