@@ -57,7 +57,7 @@ The builder's prompt starts with the System Prompt from `.claude/agents/builder.
 - **Where:** `<wt>` and its branch, plus the first two rules at the top of this command.
 - **What:** the issue body and the Today scope.
 - **File scope:** the source and spec files, plus `.changeset/`, `apps/docs/content/` and the `__screenshots__/` folders it may need.
-- **TDD:** a failing test first for every behaviour change, then the fix. Follow `CLAUDE.md`.
+- **TDD:** a failing test first for every behaviour change, then the fix. Follow `AGENTS.md`.
 - **Changeset:** add `.changeset/<slug>.md` for any user-facing change to `packages/ui`. Use `patch` for fixes and `minor` for features or breaking changes; we are on 0.x.
 - **Docs:** update `apps/docs/content/` when public API or behaviour changes.
 - **Gates before committing:** `cd <wt>/packages/ui && bunx vitest run <spec>`, then `cd <wt> && bun run check-types && bun run check:tailwind && bun run lint` (what `check:tailwind` checks and needs: `CONTRIBUTING.md` › Quality Gates). When the change touches `scripts/` or `packages/ui/scripts/`, also run `bun test ./scripts ./packages/ui/scripts` (those specs run on `bun:test`, not Vitest), and for `scripts/` also `bun run lint:scripts && bun run check-types:scripts`. Step 7 runs CI's checks before the push.

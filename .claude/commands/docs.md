@@ -9,7 +9,7 @@ Analyze and update the following documentation files:
 1. **README.md** - Project overview, getting started, API reference
 2. **DOCS.md** - Detailed API documentation
 3. **docs/**/\*.md\*\* - All markdown files in the docs directory
-4. **CLAUDE.md** - Development instructions (structure, commands, key files)
+4. **AGENTS.md** - Development instructions (structure, commands, key files)
 
 ## Process
 

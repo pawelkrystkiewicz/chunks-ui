@@ -4,7 +4,6 @@
   "description": "React 19 component library built on Base UI and styled with Tailwind CSS v4 and CVA, with optional Motion animations. Published as one npm package, chunks-ui, with a theme.css of OKLCH design tokens.",
   "folders": ["apps/docs/content", "apps/docs/props"],
   "excludeFiles": [
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
     "TESTING_STRATEGY.md",

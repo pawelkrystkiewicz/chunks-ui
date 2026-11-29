@@ -13,7 +13,7 @@ Provide a quick orientation to the codebase - useful when starting a new session
    ls -la
 
    # Check for common config files
-   ls package.json tsconfig.json .env.example CLAUDE.md README.md 2>/dev/null
+   ls package.json tsconfig.json .env.example AGENTS.md README.md 2>/dev/null
 
    # Git info
    git remote -v
@@ -22,7 +22,7 @@ Provide a quick orientation to the codebase - useful when starting a new session
 
 2. **Read key files**
    - `README.md` - Project overview
-   - `CLAUDE.md` - Development instructions (if exists)
+   - `AGENTS.md` - Development instructions (if exists)
    - `package.json` - Dependencies and scripts
    - `.env.example` - Required environment variables
 
