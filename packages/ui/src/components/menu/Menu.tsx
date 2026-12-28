@@ -262,7 +262,7 @@ export const Menu = {
   Content: MenuContent,
   Item: MenuItem,
   RadioItem: MenuRadioItem,
-  RadioGroup: BaseMenu.RadioGroup,
+  RadioGroup: BaseMenu.RadioGroup as typeof BaseMenu.RadioGroup,
   CheckboxItem: MenuCheckboxItem,
   RadioItemIndicator: MenuRadioItemIndicator,
   CheckboxItemIndicator: MenuCheckboxItemIndicator,
