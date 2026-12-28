@@ -51,5 +51,9 @@
   "peerDependencies": {
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "@typescript/native": "npm:typescript@^7.0.2"
+  },
+  "patchedDependencies": {
+    "nextra@4.6.1": "patches/nextra@4.6.1.patch",
+    "nextra-theme-docs@4.6.1": "patches/nextra-theme-docs@4.6.1.patch"
   }
 }
