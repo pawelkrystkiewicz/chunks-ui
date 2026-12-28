@@ -170,14 +170,14 @@ Browser specs (Vitest browser mode, Playwright Chromium) in `packages/ui`. They 
 
   ```bash
   D=<scratchpad>/ui-visual; rm -rf $D && mkdir -p $D && git -C <wt> archive HEAD | tar -x -C $D
-  docker run --rm --platform linux/amd64 -v $D:/work -w /work mcr.microsoft.com/playwright:v1.64.1-noble@sha256:d65108d1a8095d8b0c4a5e32bf1807a40a5ce90ff0c78473e1116b1c243235e8 bash -lc \
-    'npm i -g bun@1.4.4 >/dev/null 2>&1 && bun install --frozen-lockfile >/dev/null 2>&1 && cd packages/ui && bun run test:visual:update'
+  docker run --rm --platform linux/amd64 -v $D:/work -w /work mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e4815b5ff11cda4a541946976a4d75be8ad3aa034198628327e1e251067d79e bash -lc \
+    'npm i -g bun@1.5.0 >/dev/null 2>&1 && bun install --frozen-lockfile >/dev/null 2>&1 && cd packages/ui && bun run test:visual:update'
   rsync -am --include='*/' --include='*-linux.png' --exclude='*' $D/packages/ui/src/ <wt>/packages/ui/src/
   ```
 
   - The tag is the version `bun run check:playwright` compares; Docker accepts it together with the digest and `--platform`.
   - The bun version is the root `packageManager`, which CI's setup-bun reads; `bun run check:bun` fails when the recipe names another. An older bun can fail to read `bun.lock`.
-  - The digest in the command is the `linux/amd64` manifest of `mcr.microsoft.com/playwright:v1.64.1-noble`; CI pins the multi-arch index in the workflows' `container:`. The check compares no digest.
+  - The digest in the command is the `linux/amd64` manifest of `mcr.microsoft.com/playwright:v1.66.1-noble`; CI pins the multi-arch index in the workflows' `container:`. The check compares no digest.
   - Bump the tag and both digests with `@playwright/test`. `docker buildx imagetools inspect` on the new `-noble` tag lists the manifests.
   - `bun run update:screenshots` does the same on GitHub Actions for the current branch.
 - Look at every changed PNG before you commit it.
