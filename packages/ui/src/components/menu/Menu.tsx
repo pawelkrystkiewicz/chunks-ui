@@ -20,7 +20,7 @@ export type MenuTriggerProps = ComponentProps<typeof BaseMenu.Trigger>;
 export type MenuSeparatorProps = ComponentProps<typeof BaseMenu.Separator>;
 export type MenuGroupProps = ComponentProps<typeof BaseMenu.Group>;
 export type MenuGroupLabelProps = ComponentProps<typeof BaseMenu.GroupLabel>;
-export type MenuRadioGroupProps = ComponentProps<typeof BaseMenu.RadioGroup>;
+export type MenuRadioGroupProps = BaseMenu.RadioGroup.Props;
 export type MenuArrowProps = ComponentProps<typeof BaseMenu.Arrow>;
 
 export type MenuContentProps = ComponentProps<typeof BaseMenu.Popup> & {
@@ -262,7 +262,7 @@ export const Menu = {
   Content: MenuContent,
   Item: MenuItem,
   RadioItem: MenuRadioItem,
-  RadioGroup: BaseMenu.RadioGroup,
+  RadioGroup: BaseMenu.RadioGroup as typeof BaseMenu.RadioGroup,
   CheckboxItem: MenuCheckboxItem,
   RadioItemIndicator: MenuRadioItemIndicator,
   CheckboxItemIndicator: MenuCheckboxItemIndicator,
