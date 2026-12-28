@@ -290,7 +290,7 @@ export function browserProblem(
 function run(cmd: string[], cwd: string) {
   const { exitCode, stdout, stderr } = Bun.spawnSync(cmd, { cwd, stdout: "pipe", stderr: "pipe" });
   // webpack-cli and Next colour their output on CI runners too, which splits "WARNING in" with escape codes
-  return { exitCode, output: `${stdout}${stderr}`.replace(ANSI, "") };
+  return { exitCode: exitCode ?? 1, output: `${stdout}${stderr}`.replace(ANSI, "") };
 }
 
 function runOrThrow(cmd: string[], cwd: string) {

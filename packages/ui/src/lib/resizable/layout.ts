@@ -307,8 +307,7 @@ export type Orientation = "horizontal" | "vertical";
 
 /** What a key asks of the handle: move the boundary a step, or send it to a limit. */
 export type ResizeAction =
-  | { type: "step"; direction: 1 | -1; large: boolean }
-  | { type: "limit"; direction: 1 | -1 };
+  { type: "step"; direction: 1 | -1; large: boolean } | { type: "limit"; direction: 1 | -1 };
 
 /**
  * The action a key stands for, or null. `direction` 1 grows the panel before the handle. The
