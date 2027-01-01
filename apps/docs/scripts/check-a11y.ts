@@ -69,16 +69,6 @@ const KITCHEN_SINK_READY = { role: "heading", name: "Acme Dashboard" } as const;
 const ALLOWED: Allowed[] = [
   // Upstream Nextra chrome and default styling, which the docs render but don't write
   {
-    rule: "button-name",
-    selector: 'button[id^="headlessui-listbox-button"]',
-    why: "#299: Nextra's Copy page menu toggle is an icon-only Headless UI button without a label",
-  },
-  {
-    rule: "link-name",
-    selector: 'td > a[href^="#"]:empty',
-    why: '#299: Nextra\'s <TSDoc> props table links each row with an empty <a> that shows "#" from CSS',
-  },
-  {
     rule: "color-contrast",
     selector: 'pre code span[style*="--shiki-light:#E36209"]',
     why: "#299: Nextra's default Shiki theme github-light: parameters #E36209 on white, 3.48:1",

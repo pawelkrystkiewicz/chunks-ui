@@ -1,0 +1,13 @@
+diff --git a/dist/components/copy-page.js b/dist/components/copy-page.js
+index 11a4d45711bf431315659d381ba77bc09a6eec08..312ea963be277527234e44435e92c3cf2c555195 100644
+--- a/dist/components/copy-page.js
++++ b/dist/components/copy-page.js
+@@ -178,7 +178,7 @@ const CopyPage = (t0) => {
+   }
+   let t11;
+   if ($[15] !== handleCopy) {
+-    t11 = /* @__PURE__ */ jsx(Select, { anchor: t6, className: "x:rounded-none", options: t9, value: "", selectedOption: t10, onChange: (value) => {
++    t11 = /* @__PURE__ */ jsx(Select, { title: "Copy page options", anchor: t6, className: "x:rounded-none", options: t9, value: "", selectedOption: t10, onChange: (value) => {
+       if (value === "copy") {
+         handleCopy();
+         return;

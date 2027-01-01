@@ -1,0 +1,12 @@
+diff --git a/dist/server/tsdoc/tsdoc.js b/dist/server/tsdoc/tsdoc.js
+index 1dbff9bb7824711a461490f83627ab443c322613..56c7e92962fe9a1ee5c8c7b0178d5764e8f03593 100644
+--- a/dist/server/tsdoc/tsdoc.js
++++ b/dist/server/tsdoc/tsdoc.js
+@@ -158,6 +158,7 @@ const NameCell = ({ name, id, optional }) => {
+           "a",
+           {
+             href: `#${id}`,
++            "aria-label": `Link to ${name}`,
+             className: cn(
+               classes.anchor,
+               "x:group-hover:opacity-100! x:lg:top-1/2 x:lg:right-full x:lg:-translate-y-1/2"

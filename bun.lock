@@ -106,6 +106,10 @@
       ],
     },
   },
+  "patchedDependencies": {
+    "nextra@4.6.1": "patches/nextra@4.6.1.patch",
+    "nextra-theme-docs@4.6.1": "patches/nextra-theme-docs@4.6.1.patch",
+  },
   "overrides": {
     "zod": "~4.3.6",
   },
